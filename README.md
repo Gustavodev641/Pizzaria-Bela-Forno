@@ -22,17 +22,6 @@ Esta aplicação oferece as seguintes funcionalidades principais:
 * **Gerenciamento de Pedidos:** Painel para acompanhar e atualizar o status de todos os pedidos em tempo real.
 * **Relatórios de Vendas:** Visualização de dados de desempenho e faturamento.
 
-## 🛠️ Tecnologias Utilizadas
-
-Esta seção lista as principais tecnologias e bibliotecas utilizadas no desenvolvimento do projeto.
-
-| Categoria | Tecnologia | Versão (Exemplo) |
-| :---: | :---: | :---: |
-| **Frontend** | [Insira aqui a tecnologia principal (Ex: React, Vue.js, Angular)] | x.x.x |
-| **Styling** | [Insira aqui a tecnologia (Ex: Tailwind CSS, Styled Components)] | x.x.x |
-| **Backend** | [Insira aqui o framework/linguagem (Ex: Node.js/Express, Python/Django, Java/Spring)] | x.x.x |
-| **Banco de Dados** | [Insira aqui o banco de dados (Ex: PostgreSQL, MySQL, MongoDB)] | x.x.x |
-| **Hospedagem** | [Insira aqui a plataforma (Ex: Vercel, Heroku, AWS)] | - |
 
 ## 🚀 Como Rodar o Projeto
 
